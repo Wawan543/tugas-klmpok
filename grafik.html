@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Grafik</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body style="background:#08111d;color:white;font-family:Poppins,sans-serif;">
+
+<h1>📈 Grafik Sensor</h1>
+
+<canvas id="grafik"></canvas>
+
+<script>
+new Chart(document.getElementById('grafik'),{
+type:'line',
+data:{
+labels:['10','11','12','13','14','15'],
+datasets:[{
+label:'Suhu',
+data:[28,29,30,28,27,29],
+borderColor:'#39ff88'
+}]
+}
+});
+</script>
+
+<br>
+<a href="index.html">⬅ Kembali ke Dashboard</a>
+
+</body>
+</html>
